@@ -1,0 +1,890 @@
+{
+ "segs": [
+  {
+   "img": "ep2s/A.png",
+   "start": 0.0,
+   "dur": 8.556,
+   "a": [
+    1.0,
+    0,
+    0
+   ],
+   "b": [
+    1.12,
+    0,
+    20
+   ]
+  },
+  {
+   "img": "ep2s/B.png",
+   "start": 6.769,
+   "dur": 1.787,
+   "a": [
+    1.05,
+    0,
+    0
+   ],
+   "b": [
+    1.18,
+    0,
+    60
+   ]
+  },
+  {
+   "img": "ep2s/C.png",
+   "start": 8.556,
+   "dur": 4.712,
+   "a": [
+    1.0,
+    0,
+    0
+   ],
+   "b": [
+    1.08,
+    0,
+    0
+   ]
+  },
+  {
+   "img": "ep2s/C.png",
+   "start": 13.268,
+   "dur": 2.199,
+   "a": [
+    1.7,
+    280,
+    200
+   ],
+   "b": [
+    1.75,
+    270,
+    190
+   ]
+  },
+  {
+   "img": "ep2s/C.png",
+   "start": 15.467,
+   "dur": 2.099,
+   "a": [
+    1.7,
+    100,
+    200
+   ],
+   "b": [
+    1.75,
+    90,
+    190
+   ]
+  },
+  {
+   "img": "ep2s/C.png",
+   "start": 17.565,
+   "dur": 2.349,
+   "a": [
+    1.7,
+    -90,
+    230
+   ],
+   "b": [
+    1.75,
+    -100,
+    220
+   ]
+  },
+  {
+   "img": "ep2s/B.png",
+   "start": 19.914,
+   "dur": 2.413,
+   "a": [
+    1.25,
+    0,
+    80
+   ],
+   "b": [
+    1.1,
+    0,
+    30
+   ]
+  },
+  {
+   "img": "ep2s/D.png",
+   "start": 22.327,
+   "dur": 6.758,
+   "a": [
+    1.0,
+    0,
+    0
+   ],
+   "b": [
+    1.15,
+    -40,
+    60
+   ]
+  },
+  {
+   "img": "ep2s/E.png",
+   "start": 29.085,
+   "dur": 5.126,
+   "a": [
+    1.05,
+    0,
+    0
+   ],
+   "b": [
+    1.15,
+    0,
+    -30
+   ]
+  },
+  {
+   "img": "ep2s/F.png",
+   "start": 34.211,
+   "dur": 3.817,
+   "a": [
+    1.25,
+    0,
+    40
+   ],
+   "b": [
+    1.05,
+    0,
+    0
+   ]
+  },
+  {
+   "img": "ep2s/G.png",
+   "start": 38.028,
+   "dur": 3.717,
+   "a": [
+    1.3,
+    140,
+    150
+   ],
+   "b": [
+    1.4,
+    150,
+    170
+   ]
+  },
+  {
+   "img": "ep2s/G.png",
+   "start": 41.745,
+   "dur": 3.708,
+   "a": [
+    1.45,
+    -170,
+    -120
+   ],
+   "b": [
+    1.55,
+    -180,
+    -130
+   ]
+  },
+  {
+   "img": "ep2s/H.png",
+   "start": 45.453,
+   "dur": 5.587,
+   "a": [
+    1.0,
+    0,
+    0
+   ],
+   "b": [
+    1.1,
+    0,
+    60
+   ]
+  },
+  {
+   "img": "ep2s/H.png",
+   "start": 51.04,
+   "dur": 3.02,
+   "a": [
+    1.6,
+    0,
+    300
+   ],
+   "b": [
+    1.7,
+    0,
+    310
+   ]
+  },
+  {
+   "img": "ep2s/I.png",
+   "start": 54.06,
+   "dur": 15.636,
+   "a": [
+    1.0,
+    0,
+    0
+   ],
+   "b": [
+    1.2,
+    0,
+    40
+   ]
+  },
+  {
+   "img": "ep2s/J.png",
+   "start": 69.696,
+   "dur": 4.307,
+   "a": [
+    1.0,
+    0,
+    0
+   ],
+   "b": [
+    1.15,
+    0,
+    -20
+   ]
+  },
+  {
+   "img": "ep2s/H.png",
+   "start": 74.003,
+   "dur": 4.736,
+   "a": [
+    1.55,
+    0,
+    300
+   ],
+   "b": [
+    1.65,
+    0,
+    290
+   ]
+  },
+  {
+   "img": "ep2s/K.png",
+   "start": 78.739,
+   "dur": 4.919,
+   "a": [
+    1.0,
+    0,
+    0
+   ],
+   "b": [
+    1.08,
+    0,
+    0
+   ]
+  },
+  {
+   "img": "ep2s/K.png",
+   "start": 83.658,
+   "dur": 3.992,
+   "a": [
+    1.5,
+    180,
+    100
+   ],
+   "b": [
+    1.6,
+    190,
+    110
+   ]
+  },
+  {
+   "img": "ep2s/L.png",
+   "start": 87.65,
+   "dur": 14.262,
+   "a": [
+    1.0,
+    0,
+    0
+   ],
+   "b": [
+    1.15,
+    0,
+    30
+   ]
+  },
+  {
+   "img": "ep2s/N.png",
+   "start": 101.912,
+   "dur": 5.279,
+   "a": [
+    1.0,
+    0,
+    0
+   ],
+   "b": [
+    1.12,
+    0,
+    0
+   ]
+  },
+  {
+   "img": "ep2s/O.png",
+   "start": 107.191,
+   "dur": 2.486,
+   "a": [
+    1.05,
+    0,
+    0
+   ],
+   "b": [
+    1.15,
+    0,
+    50
+   ]
+  },
+  {
+   "img": "ep2s/P.png",
+   "start": 109.677,
+   "dur": 9.762,
+   "a": [
+    1.0,
+    0,
+    0
+   ],
+   "b": [
+    1.2,
+    0,
+    60
+   ]
+  },
+  {
+   "img": "ep2s/K.png",
+   "start": 119.439,
+   "dur": 7.44,
+   "a": [
+    1.25,
+    180,
+    90
+   ],
+   "b": [
+    1.0,
+    0,
+    0
+   ]
+  }
+ ],
+ "caps": [
+  {
+   "text": "That afternoon",
+   "start": 0.3,
+   "end": 1.572
+  },
+  {
+   "text": "Auntie Wang's bag ripped in the hallway",
+   "start": 1.452,
+   "end": 4.643
+  },
+  {
+   "text": "Oranges rolled everywhere",
+   "start": 4.523,
+   "end": 6.639
+  },
+  {
+   "text": "Oh no!",
+   "start": 6.869,
+   "end": 7.329
+  },
+  {
+   "text": "My oranges!",
+   "start": 7.209,
+   "end": 7.953
+  },
+  {
+   "text": "My oranges!",
+   "start": 7.833,
+   "end": 8.576
+  },
+  {
+   "text": "Four people were waiting by the elevator",
+   "start": 8.756,
+   "end": 11.515
+  },
+  {
+   "text": "Not one of them bent down",
+   "start": 11.395,
+   "end": 13.188
+  },
+  {
+   "text": "One scrolled his phone",
+   "start": 13.368,
+   "end": 15.062
+  },
+  {
+   "text": "One slowly sipped her milk tea",
+   "start": 14.942,
+   "end": 17.183
+  },
+  {
+   "text": "One stared up at the elevator numbers",
+   "start": 17.063,
+   "end": 19.784
+  },
+  {
+   "text": "Well",
+   "start": 20.014,
+   "end": 20.405
+  },
+  {
+   "text": "what now?",
+   "start": 20.285,
+   "end": 20.893
+  },
+  {
+   "text": "Is anybody gonna help me?",
+   "start": 20.773,
+   "end": 22.247
+  },
+  {
+   "text": "Then Jay walked in",
+   "start": 22.427,
+   "end": 24.096
+  },
+  {
+   "text": "headphones on",
+   "start": 23.976,
+   "end": 25.237
+  },
+  {
+   "text": "He looked at the oranges",
+   "start": 25.117,
+   "end": 27.275
+  },
+  {
+   "text": "Then at Auntie Wang",
+   "start": 27.155,
+   "end": 28.905
+  },
+  {
+   "text": "Didn't see it",
+   "start": 29.185,
+   "end": 30.27
+  },
+  {
+   "text": "didn't see it",
+   "start": 30.15,
+   "end": 31.235
+  },
+  {
+   "text": "He stepped right over an orange",
+   "start": 31.415,
+   "end": 33.424
+  },
+  {
+   "text": "and pressed the button",
+   "start": 33.304,
+   "end": 34.825
+  },
+  {
+   "text": "A second later",
+   "start": 34.705,
+   "end": 35.739
+  },
+  {
+   "text": "a green onion landed on his head",
+   "start": 35.619,
+   "end": 37.749
+  },
+  {
+   "text": "Hey",
+   "start": 38.128,
+   "end": 38.566
+  },
+  {
+   "text": "kid!",
+   "start": 38.446,
+   "end": 38.884
+  },
+  {
+   "text": "You saw it",
+   "start": 38.764,
+   "end": 39.757
+  },
+  {
+   "text": "and you won't even help?",
+   "start": 39.637,
+   "end": 41.664
+  },
+  {
+   "text": "There's so many people here",
+   "start": 41.845,
+   "end": 44.01
+  },
+  {
+   "text": "why should it be me?",
+   "start": 43.89,
+   "end": 45.374
+  },
+  {
+   "text": "What he didn't know is that",
+   "start": 45.553,
+   "end": 47.32
+  },
+  {
+   "text": "psychologists have studied this",
+   "start": 47.2,
+   "end": 49.212
+  },
+  {
+   "text": "exact sentence for decades",
+   "start": 49.092,
+   "end": 50.859
+  },
+  {
+   "text": "It's called the bystander effect",
+   "start": 51.14,
+   "end": 53.68
+  },
+  {
+   "text": "In 1968",
+   "start": 54.26,
+   "end": 55.005
+  },
+  {
+   "text": "there was an experiment",
+   "start": 54.885,
+   "end": 56.881
+  },
+  {
+   "text": "Students chatted over intercoms",
+   "start": 56.761,
+   "end": 59.383
+  },
+  {
+   "text": "Suddenly",
+   "start": 59.263,
+   "end": 60.086
+  },
+  {
+   "text": "someone had a seizure and called for help",
+   "start": 59.966,
+   "end": 63.369
+  },
+  {
+   "text": "People who thought they were the",
+   "start": 63.549,
+   "end": 65.99
+  },
+  {
+   "text": "only one listening?",
+   "start": 65.87,
+   "end": 67.368
+  },
+  {
+   "text": "Eighty-five percent rushed out",
+   "start": 67.248,
+   "end": 69.616
+  },
+  {
+   "text": "People who thought four others",
+   "start": 69.796,
+   "end": 71.658
+  },
+  {
+   "text": "heard it too",
+   "start": 71.538,
+   "end": 72.529
+  },
+  {
+   "text": "only thirty-one percent",
+   "start": 72.409,
+   "end": 73.923
+  },
+  {
+   "text": "The more people there are",
+   "start": 74.103,
+   "end": 75.568
+  },
+  {
+   "text": "the more everyone thinks someone",
+   "start": 75.448,
+   "end": 77.224
+  },
+  {
+   "text": "else will handle it",
+   "start": 77.104,
+   "end": 78.259
+  },
+  {
+   "text": "Auntie Wang thought for a moment",
+   "start": 78.839,
+   "end": 80.939
+  },
+  {
+   "text": "then pointed at the guy in the",
+   "start": 80.819,
+   "end": 82.738
+  },
+  {
+   "text": "orange helmet",
+   "start": 82.618,
+   "end": 83.578
+  },
+  {
+   "text": "You!",
+   "start": 83.758,
+   "end": 84.142
+  },
+  {
+   "text": "Orange helmet!",
+   "start": 84.022,
+   "end": 85.065
+  },
+  {
+   "text": "Yes",
+   "start": 84.945,
+   "end": 85.328
+  },
+  {
+   "text": "you!",
+   "start": 85.208,
+   "end": 85.592
+  },
+  {
+   "text": "Help me pick up these oranges!",
+   "start": 85.472,
+   "end": 87.57
+  },
+  {
+   "text": "He froze for a second",
+   "start": 87.75,
+   "end": 89.418
+  },
+  {
+   "text": "then crouched down right away",
+   "start": 89.298,
+   "end": 91.53
+  },
+  {
+   "text": "And the other three?",
+   "start": 91.41,
+   "end": 92.938
+  },
+  {
+   "text": "They joined in too",
+   "start": 92.818,
+   "end": 94.275
+  },
+  {
+   "text": "A beach experiment found that when",
+   "start": 94.455,
+   "end": 97.035
+  },
+  {
+   "text": "people were asked directly",
+   "start": 96.915,
+   "end": 98.989
+  },
+  {
+   "text": "ninety-five percent stepped in",
+   "start": 98.869,
+   "end": 101.232
+  },
+  {
+   "text": "But nobody noticed",
+   "start": 102.112,
+   "end": 103.926
+  },
+  {
+   "text": "the orange cat on the bench was gone",
+   "start": 103.806,
+   "end": 106.911
+  },
+  {
+   "text": "Huh?",
+   "start": 107.291,
+   "end": 107.788
+  },
+  {
+   "text": "Where's my fish?",
+   "start": 107.668,
+   "end": 109.297
+  },
+  {
+   "text": "On top of the mailboxes",
+   "start": 109.877,
+   "end": 112.124
+  },
+  {
+   "text": "the cat held the fish in his mouth",
+   "start": 112.004,
+   "end": 115.227
+  },
+  {
+   "text": "and slowly narrowed his eyes",
+   "start": 115.107,
+   "end": 117.797
+  },
+  {
+   "text": "Whatever",
+   "start": 118.077,
+   "end": 118.759
+  },
+  {
+   "text": "Next time you need help",
+   "start": 119.639,
+   "end": 121.547
+  },
+  {
+   "text": "don't ask if anyone can help",
+   "start": 121.427,
+   "end": 123.709
+  },
+  {
+   "text": "Point at one person",
+   "start": 123.589,
+   "end": 125.199
+  }
+ ],
+ "sfx": [
+  {
+   "at": 0.5,
+   "f": "cloth",
+   "v": 0.6
+  },
+  {
+   "at": 0.6,
+   "f": "rip",
+   "v": 0.7
+  },
+  {
+   "at": 0.9,
+   "f": "plop2",
+   "v": 0.35
+  },
+  {
+   "at": 1.1,
+   "f": "plop1",
+   "v": 0.35
+  },
+  {
+   "at": 1.3,
+   "f": "plop2",
+   "v": 0.35
+  },
+  {
+   "at": 1.5,
+   "f": "plop1",
+   "v": 0.35
+  },
+  {
+   "at": 1.7000000000000002,
+   "f": "plop2",
+   "v": 0.35
+  },
+  {
+   "at": 1.9,
+   "f": "plop1",
+   "v": 0.35
+  },
+  {
+   "at": 13.668000000000001,
+   "f": "crickets",
+   "v": 0.45
+  },
+  {
+   "at": 22.427,
+   "f": "step",
+   "v": 0.3
+  },
+  {
+   "at": 22.877,
+   "f": "step",
+   "v": 0.3
+  },
+  {
+   "at": 23.326999999999998,
+   "f": "step",
+   "v": 0.3
+  },
+  {
+   "at": 23.777,
+   "f": "step",
+   "v": 0.3
+  },
+  {
+   "at": 24.227,
+   "f": "step",
+   "v": 0.3
+  },
+  {
+   "at": 32.6578,
+   "f": "button",
+   "v": 0.6
+  },
+  {
+   "at": 34.1113,
+   "f": "whoosh",
+   "v": 0.6
+  },
+  {
+   "at": 34.2113,
+   "f": "bonk",
+   "v": 0.9
+  },
+  {
+   "at": 34.2613,
+   "f": "boing2",
+   "v": 0.4
+  },
+  {
+   "at": 45.452999999999996,
+   "f": "pop",
+   "v": 0.7
+  },
+  {
+   "at": 54.059999999999995,
+   "f": "whoosh2",
+   "v": 0.4
+  },
+  {
+   "at": 78.739,
+   "f": "whoosh2",
+   "v": 0.4
+  },
+  {
+   "at": 88.25,
+   "f": "plop1",
+   "v": 0.25
+  },
+  {
+   "at": 88.6,
+   "f": "plop1",
+   "v": 0.25
+  },
+  {
+   "at": 88.95,
+   "f": "plop1",
+   "v": 0.25
+  },
+  {
+   "at": 89.3,
+   "f": "plop1",
+   "v": 0.25
+  },
+  {
+   "at": 89.65,
+   "f": "plop1",
+   "v": 0.25
+  },
+  {
+   "at": 90.0,
+   "f": "plop1",
+   "v": 0.25
+  },
+  {
+   "at": 101.91199999999999,
+   "f": "squeak",
+   "v": 0.25
+  },
+  {
+   "at": 117.477,
+   "f": "eat",
+   "v": 0.5
+  },
+  {
+   "at": 118.789,
+   "f": "burp",
+   "v": 0.6
+  }
+ ],
+ "total": 126.88,
+ "voice": "ep2e/voice.wav"
+}
