@@ -1,0 +1,372 @@
+{
+ "lines": [
+  {
+   "id": "01",
+   "say": "It's 3 AM. You're almost asleep.",
+   "key": "3:00 AM",
+   "mood": "night",
+   "start": 0.5,
+   "dur": 2.21
+  },
+  {
+   "id": "02",
+   "say": "And then I go... hey. Remember that time you waved at someone... who wasn't waving at you?",
+   "key": "👋 ...",
+   "mood": "sly",
+   "start": 3.21,
+   "dur": 5.03
+  },
+  {
+   "id": "03",
+   "say": "Yeah. Sorry. That's me. Your brain.",
+   "key": "HI. I'M YOUR BRAIN.",
+   "mood": "wave",
+   "start": 8.689,
+   "dur": 2.977
+  },
+  {
+   "id": "04",
+   "say": "Here's why I do it.",
+   "key": "WHY?",
+   "mood": "point",
+   "start": 12.166,
+   "dur": 0.76
+  },
+  {
+   "id": "05",
+   "say": "One. I save embarrassing moments in bold. Strong feelings make memories stick. For years.",
+   "key": "SAVED IN BOLD",
+   "mood": "stamp",
+   "start": 13.526,
+   "dur": 6.028
+  },
+  {
+   "id": "06",
+   "say": "Two. To me, embarrassment feels like danger. Long ago, getting kicked out of the group was a real threat. So I replay it, to make sure you never do it again.",
+   "key": "CRINGE = DANGER",
+   "mood": "alarm",
+   "start": 20.153,
+   "dur": 9.569
+  },
+  {
+   "id": "07",
+   "say": "Three. At night, there's nothing else to think about. No phone. No noise. So I wander... straight to the cringe.",
+   "key": "NOTHING ELSE TO DO",
+   "mood": "night",
+   "start": 30.323,
+   "dur": 7.765
+  },
+  {
+   "id": "08",
+   "say": "But here's the good news. Almost nobody else remembers your moment.",
+   "key": "NOBODY REMEMBERS",
+   "mood": "happy",
+   "start": 38.788,
+   "dur": 3.514
+  },
+  {
+   "id": "09",
+   "say": "They're too busy replaying their own.",
+   "key": "THEY'RE CRINGING TOO",
+   "mood": "sly",
+   "start": 42.602,
+   "dur": 1.637
+  },
+  {
+   "id": "10",
+   "say": "So next time I do this, just tell me: thanks, brain. Not now.",
+   "key": "\"THANKS, BRAIN. NOT NOW.\"",
+   "mood": "point",
+   "start": 44.839,
+   "dur": 4.329
+  },
+  {
+   "id": "11",
+   "say": "Follow for more from your brain's manual.",
+   "key": "BRAIN MANUAL",
+   "mood": "wave",
+   "start": 49.867,
+   "dur": 1.827
+  }
+ ],
+ "caps": [
+  {
+   "text": "It's 3 AM.",
+   "start": 0.5,
+   "end": 1.422
+  },
+  {
+   "text": "You're almost asleep.",
+   "start": 1.322,
+   "end": 2.81
+  },
+  {
+   "text": "And then I go...",
+   "start": 3.21,
+   "end": 4.264
+  },
+  {
+   "text": "hey.",
+   "start": 4.164,
+   "end": 4.698
+  },
+  {
+   "text": "Remember that time you waved",
+   "start": 4.598,
+   "end": 6.172
+  },
+  {
+   "text": "at someone...",
+   "start": 6.072,
+   "end": 6.996
+  },
+  {
+   "text": "who wasn't waving at you?",
+   "start": 6.896,
+   "end": 8.34
+  },
+  {
+   "text": "Yeah.",
+   "start": 8.689,
+   "end": 9.374
+  },
+  {
+   "text": "Sorry.",
+   "start": 9.274,
+   "end": 10.012
+  },
+  {
+   "text": "That's me.",
+   "start": 9.912,
+   "end": 10.862
+  },
+  {
+   "text": "Your brain.",
+   "start": 10.762,
+   "end": 11.766
+  },
+  {
+   "text": "Here's why I do it.",
+   "start": 12.166,
+   "end": 13.026
+  },
+  {
+   "text": "One.",
+   "start": 13.526,
+   "end": 14.174
+  },
+  {
+   "text": "I save embarrassing moments in bold.",
+   "start": 14.074,
+   "end": 16.476
+  },
+  {
+   "text": "Strong feelings make memories stick.",
+   "start": 16.376,
+   "end": 18.777
+  },
+  {
+   "text": "For years.",
+   "start": 18.677,
+   "end": 19.654
+  },
+  {
+   "text": "Two.",
+   "start": 20.153,
+   "end": 20.736
+  },
+  {
+   "text": "To me",
+   "start": 20.636,
+   "end": 21.316
+  },
+  {
+   "text": "embarrassment feels like danger.",
+   "start": 21.216,
+   "end": 23.153
+  },
+  {
+   "text": "Long ago",
+   "start": 23.053,
+   "end": 23.878
+  },
+  {
+   "text": "getting kicked out of the",
+   "start": 23.778,
+   "end": 25.376
+  },
+  {
+   "text": "group was a real threat.",
+   "start": 25.276,
+   "end": 26.826
+  },
+  {
+   "text": "So I replay it",
+   "start": 26.726,
+   "end": 27.841
+  },
+  {
+   "text": "to make sure you never do it again.",
+   "start": 27.741,
+   "end": 29.822
+  },
+  {
+   "text": "Three.",
+   "start": 30.323,
+   "end": 31.053
+  },
+  {
+   "text": "At night",
+   "start": 30.953,
+   "end": 31.84
+  },
+  {
+   "text": "there's nothing else to think about.",
+   "start": 31.74,
+   "end": 34.043
+  },
+  {
+   "text": "No phone.",
+   "start": 33.943,
+   "end": 34.83
+  },
+  {
+   "text": "No noise.",
+   "start": 34.73,
+   "end": 35.617
+  },
+  {
+   "text": "So I wander...",
+   "start": 35.517,
+   "end": 36.666
+  },
+  {
+   "text": "straight to the cringe.",
+   "start": 36.566,
+   "end": 38.188
+  },
+  {
+   "text": "But here's the good news.",
+   "start": 38.788,
+   "end": 40.2
+  },
+  {
+   "text": "Almost nobody else remembers",
+   "start": 40.1,
+   "end": 41.64
+  },
+  {
+   "text": "your moment.",
+   "start": 41.54,
+   "end": 42.402
+  },
+  {
+   "text": "They're too busy replaying",
+   "start": 42.602,
+   "end": 43.793
+  },
+  {
+   "text": "their own.",
+   "start": 43.693,
+   "end": 44.339
+  },
+  {
+   "text": "So next time I do this",
+   "start": 44.839,
+   "end": 46.382
+  },
+  {
+   "text": "just tell me",
+   "start": 46.282,
+   "end": 47.327
+  },
+  {
+   "text": "thanks",
+   "start": 47.227,
+   "end": 47.974
+  },
+  {
+   "text": "brain.",
+   "start": 47.874,
+   "end": 48.571
+  },
+  {
+   "text": "Not now.",
+   "start": 48.471,
+   "end": 49.268
+  },
+  {
+   "text": "Follow for more from your",
+   "start": 49.867,
+   "end": 51.056
+  },
+  {
+   "text": "brain's manual.",
+   "start": 50.956,
+   "end": 51.794
+  }
+ ],
+ "sfx": [
+  {
+   "at": 0.3,
+   "f": "crickets",
+   "v": 0.35
+  },
+  {
+   "at": 4.21,
+   "f": "squeak",
+   "v": 0.4
+  },
+  {
+   "at": 8.539,
+   "f": "pop",
+   "v": 0.7
+  },
+  {
+   "at": 12.016,
+   "f": "whoosh",
+   "v": 0.5
+  },
+  {
+   "at": 14.725999999999999,
+   "f": "bonk",
+   "v": 0.55
+  },
+  {
+   "at": 20.653,
+   "f": "boing2",
+   "v": 0.4
+  },
+  {
+   "at": 30.123,
+   "f": "whoosh2",
+   "v": 0.4
+  },
+  {
+   "at": 31.323,
+   "f": "crickets",
+   "v": 0.3
+  },
+  {
+   "at": 38.638,
+   "f": "pop",
+   "v": 0.6
+  },
+  {
+   "at": 44.689,
+   "f": "whoosh",
+   "v": 0.45
+  },
+  {
+   "at": 47.039,
+   "f": "button",
+   "v": 0.6
+  },
+  {
+   "at": 49.717,
+   "f": "boing",
+   "v": 0.45
+  }
+ ],
+ "total": 53.29
+}
