@@ -16,12 +16,12 @@ const ST = (id: string) => D.lines.find((l) => l.id === id)!.start;
 // Stock clips: [file, from, to, playbackRate, tint]
 const CLIPS: [string, number, number, number, string][] = [
   ['bx/c169445.mp4', 0, 1.4, 1, 'rgba(10,15,40,0.35)'],
-  ['bx/c233390.mp4', 1.4, 3.1, 1, 'rgba(10,15,40,0.35)'],
-  ['bx/c151295.mp4', 3.1, ST('03') - 0.3, 0.8, 'rgba(10,15,50,0.45)'],
-  ['bx/c351986.mp4', ST('06') + 4.2, ST('07') - 0.3, 0.9, 'rgba(120,0,20,0.35)'],
+  ['bx/c345078.mp4', 1.4, 3.1, 1, 'rgba(10,15,40,0.35)'],
+  ['bx/c272238.mp4', 3.1, ST('03') - 0.3, 0.8, 'rgba(10,15,50,0.45)'],
+  ['bx/c202753.mp4', ST('06') + 4.2, ST('07') - 0.3, 0.9, 'rgba(120,0,20,0.35)'],
   ['bx/c263011.mp4', ST('07') - 0.3, ST('08') - 0.3, 0.6, 'rgba(10,15,50,0.4)'],
-  ['bx/c248449.mp4', ST('08') - 0.3, ST('09') - 0.2, 1, 'rgba(60,30,0,0.25)'],
-  ['bx/c356888.mp4', ST('09') - 0.2, ST('10') - 0.3, 1, 'rgba(20,10,40,0.3)'],
+  ['bx/c183448.mp4', ST('08') - 0.3, ST('09') - 0.2, 1, 'rgba(60,30,0,0.25)'],
+  ['bx/c379540.mp4', ST('09') - 0.2, ST('10') - 0.3, 1, 'rgba(20,10,40,0.3)'],
 ];
 
 const cl = (x: number) => Math.max(0, Math.min(1, x));
@@ -47,7 +47,7 @@ const Drop: React.FC<{x: number; y: number; k: number}> = ({x, y, k}) => (
   <div style={{position: 'absolute', left: x, top: y + k * 60, width: 34, height: 48, opacity: 1 - k, background: 'linear-gradient(#bfe6ff,#5fb4f0)', borderRadius: '50% 50% 50% 50% / 60% 60% 40% 40%', transform: 'rotate(180deg)', borderTopLeftRadius: 0, boxShadow: '0 0 0 3px #2a6fa8'}} />
 );
 
-export const BrainEx2: React.FC = () => {
+export const BrainEx2: React.FC<{silent?: boolean}> = ({silent = false}) => {
   useFont();
   const frame = useCurrentFrame();
   const {fps} = useVideoConfig();
@@ -153,13 +153,13 @@ export const BrainEx2: React.FC = () => {
       <Img src={staticFile('bx/brain.png')} style={{position: 'absolute', left: 540 - 330 + x, top: y, width: 660, opacity: op,
         transform: `rotate(${rot}deg) scale(${sc * sx}, ${sc * sy})`, transformOrigin: L.id === '04' ? '50% 50%' : '50% 80%', filter: sticker ? 'drop-shadow(0 0 0 #fff) drop-shadow(0 10px 20px rgba(0,0,0,0.6))' : 'drop-shadow(0 24px 30px rgba(0,0,0,0.4))'}} />
 
-      {cap ? (
+      {cap && !silent ? (
         <div style={{position: 'absolute', left: 60, right: 60, top: 1560, textAlign: 'center', color: '#fff', fontSize: 54, fontWeight: 700, lineHeight: 1.3, textShadow: '0 3px 8px rgba(0,0,0,0.9), 0 0 20px rgba(0,0,0,0.6)'}}>{cap.text}</div>
       ) : null}
 
       <AbsoluteFill style={{background: '#000', opacity: fade}} />
-      <Audio src={staticFile('bx/voice.wav')} />
-      {D.sfx.map((s, j) => (
+      {silent ? null : <Audio src={staticFile('bx/voice.wav')} />}
+      {(silent ? [] : D.sfx).map((s, j) => (
         <Sequence key={j} from={Math.max(0, Math.round(s.at * fps))} durationInFrames={Math.round(3 * fps)}>
           <Audio src={staticFile(`sfx2/${s.f}.wav`)} volume={s.v} />
         </Sequence>
