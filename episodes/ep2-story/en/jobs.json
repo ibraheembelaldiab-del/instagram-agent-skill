@@ -1,0 +1,152 @@
+[
+ {
+  "name": "01",
+  "who": "nar",
+  "text": "That afternoon, Auntie Wang's bag ripped in the hallway. Oranges rolled everywhere.",
+  "instruct": "Speak slowly, like telling a story."
+ },
+ {
+  "name": "02",
+  "who": "auntie_deep",
+  "text": "Oh no! My oranges! My oranges!",
+  "instruct": "Speak loudly and fast."
+ },
+ {
+  "name": "03",
+  "who": "nar",
+  "text": "Four people were waiting by the elevator. Not one of them bent down.",
+  "instruct": "Speak slowly, like telling a story."
+ },
+ {
+  "name": "04",
+  "who": "nar",
+  "text": "One scrolled his phone. One slowly sipped her milk tea. One stared up at the elevator numbers.",
+  "instruct": "Speak slowly, like telling a story."
+ },
+ {
+  "name": "05",
+  "who": "auntie_deep",
+  "text": "Well, what now? Is anybody gonna help me?",
+  "instruct": "Speak loudly and fast."
+ },
+ {
+  "name": "06",
+  "who": "nar",
+  "text": "Then Jay walked in, headphones on. He looked at the oranges. Then at Auntie Wang.",
+  "instruct": "Speak slowly, like telling a story."
+ },
+ {
+  "name": "07",
+  "who": "jay",
+  "text": "Didn't see it... didn't see it...",
+  "instruct": "Whisper quietly."
+ },
+ {
+  "name": "08",
+  "who": "nar",
+  "text": "He stepped right over an orange and pressed the button. A second later, a green onion landed on his head.",
+  "instruct": "Speak slowly, like telling a story."
+ },
+ {
+  "name": "09",
+  "who": "auntie_deep",
+  "text": "Hey, kid! You saw it, and you won't even help?",
+  "instruct": "Speak loudly and angrily."
+ },
+ {
+  "name": "10",
+  "who": "jay",
+  "text": "There's so many people here... why should it be me?",
+  "instruct": "Speak in an annoyed voice."
+ },
+ {
+  "name": "11",
+  "who": "nar",
+  "text": "What he didn't know is that psychologists have studied this exact sentence for decades.",
+  "instruct": "Speak slowly, like telling a story."
+ },
+ {
+  "name": "12",
+  "who": "brain",
+  "text": "It's called the bystander effect.",
+  "instruct": "Speak brightly and cheerfully."
+ },
+ {
+  "name": "13",
+  "who": "nar",
+  "text": "In 1968, there was an experiment. Students chatted over intercoms. Suddenly, someone had a seizure and called for help.",
+  "instruct": "Speak slowly, like telling a story."
+ },
+ {
+  "name": "14",
+  "who": "nar",
+  "text": "People who thought they were the only one listening? Eighty-five percent rushed out.",
+  "instruct": "Speak slowly, like telling a story."
+ },
+ {
+  "name": "15",
+  "who": "nar",
+  "text": "People who thought four others heard it too... only thirty-one percent.",
+  "instruct": "Speak slowly, like telling a story."
+ },
+ {
+  "name": "16",
+  "who": "brain",
+  "text": "The more people there are, the more everyone thinks someone else will handle it.",
+  "instruct": "Speak brightly and cheerfully."
+ },
+ {
+  "name": "17",
+  "who": "nar",
+  "text": "Auntie Wang thought for a moment, then pointed at the guy in the orange helmet.",
+  "instruct": "Speak slowly, like telling a story."
+ },
+ {
+  "name": "18",
+  "who": "auntie_deep",
+  "text": "You! Orange helmet! Yes, you! Help me pick up these oranges!",
+  "instruct": "Speak loudly and fast."
+ },
+ {
+  "name": "19",
+  "who": "nar",
+  "text": "He froze for a second, then crouched down right away. And the other three? They joined in too.",
+  "instruct": "Speak slowly, like telling a story."
+ },
+ {
+  "name": "20",
+  "who": "nar",
+  "text": "A beach experiment found that when people were asked directly, ninety-five percent stepped in.",
+  "instruct": "Speak slowly, like telling a story."
+ },
+ {
+  "name": "21",
+  "who": "nar",
+  "text": "But nobody noticed... the orange cat on the bench was gone.",
+  "instruct": "Speak slowly and mysteriously."
+ },
+ {
+  "name": "22",
+  "who": "auntie_deep",
+  "text": "Huh? Where's my fish?",
+  "instruct": "Speak in a confused voice."
+ },
+ {
+  "name": "23",
+  "who": "nar",
+  "text": "On top of the mailboxes, the cat held the fish in his mouth, and slowly narrowed his eyes.",
+  "instruct": "Speak slowly and mysteriously."
+ },
+ {
+  "name": "24",
+  "who": "catold",
+  "text": "Whatever...",
+  "instruct": "Speak slowly and lazily."
+ },
+ {
+  "name": "25",
+  "who": "nar",
+  "text": "Next time you need help, don't ask if anyone can help. Point at one person.",
+  "instruct": "Speak slowly, like telling a story."
+ }
+]

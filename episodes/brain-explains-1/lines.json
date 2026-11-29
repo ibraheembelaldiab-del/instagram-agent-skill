@@ -1,0 +1,13 @@
+[
+ {"id":"01","say":"It's 3 AM. You're almost asleep.","key":"3:00 AM","mood":"night"},
+ {"id":"02","say":"And then I go... hey. Remember that time you waved at someone... who wasn't waving at you?","key":"👋 ...","mood":"sly"},
+ {"id":"03","say":"Yeah. Sorry. That's me. Your brain.","key":"HI. I'M YOUR BRAIN.","mood":"wave"},
+ {"id":"04","say":"Here's why I do it.","key":"WHY?","mood":"point"},
+ {"id":"05","say":"One. I save embarrassing moments in bold. Strong feelings make memories stick. For years.","key":"SAVED IN BOLD","mood":"stamp"},
+ {"id":"06","say":"Two. To me, embarrassment feels like danger. Long ago, getting kicked out of the group was a real threat. So I replay it, to make sure you never do it again.","key":"CRINGE = DANGER","mood":"alarm"},
+ {"id":"07","say":"Three. At night, there's nothing else to think about. No phone. No noise. So I wander... straight to the cringe.","key":"NOTHING ELSE TO DO","mood":"night"},
+ {"id":"08","say":"But here's the good news. Almost nobody else remembers your moment.","key":"NOBODY REMEMBERS","mood":"happy"},
+ {"id":"09","say":"They're too busy replaying their own.","key":"THEY'RE CRINGING TOO","mood":"sly"},
+ {"id":"10","say":"So next time I do this, just tell me: thanks, brain. Not now.","key":"\"THANKS, BRAIN. NOT NOW.\"","mood":"point"},
+ {"id":"11","say":"Follow for more from your brain's manual.","key":"BRAIN MANUAL","mood":"wave"}
+]
